@@ -460,7 +460,9 @@ An instance accepts at most 30 new rooms per hour from one IP, so the load test 
 
 ## License & credits
 
-MIT © Zefeng Cai (see `LICENSE`).
+Copyright © 2026 Zefeng Cai. Licensed under the [GNU Affero General Public License v3.0](LICENSE)
+(`AGPL-3.0-only`). If you run a modified version for other people, the AGPL requires you to offer them its source
+code (section 13).
 
 - Background art and wolf favicons come from [werewolf-viewer](https://github.com/caizefeng/werewolf-viewer).
 - Title font: Cinzel, SIL Open Font License 1.1 (`client/public/fonts/OFL-Cinzel.txt`).
